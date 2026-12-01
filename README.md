@@ -4,16 +4,17 @@ A private, local-first desktop app for tracking all your financial assets in **P
 
 **[⬇ Download the latest version (.dmg)](https://github.com/cabajero/FinAssist-releases/releases/latest)** — the installer is attached to each release (under *Assets*), not stored as a file in this repository.
 
-This repository holds the **released app** only.
+This repository holds the **released app** only. Every release also has the **user manual** (`FinAssist-User-Manual.pdf`, with screenshots) under *Assets*: installing, connecting your accounts, every screen, the services FinAssist uses and where your data and keys are kept.
 
 ## What it does
 
 - **Interactive Brokers** — imports Activity Flex statements (file or automatic sync on your schedule): stocks, ETFs, options, dividends, withholding tax, corporate actions, cash.
 - **Crypto** — automatic read-only sync with Binance and Coinbase, transaction history (CSV) from Binance, Coinbase, Crypto.com (App and Exchange) and Revolut, or entries by hand; live prices from Coinbase, Binance and Crypto.com, and daily price history from Binance.
-- **Options** — open contracts with live prices (with a tastytrade account), vertical spreads as one row with a profit-and-loss chart, a yearly summary of closed options.
+- **Options** — open contracts with live prices (with a tastytrade account), vertical spreads as one row with a profit-and-loss chart, closed spreads with their result and how long they lasted, a yearly summary of closed options.
 - **Cash and real estate** — bank and savings balances per place; properties with purchase details, co-ownership share and dated valuations, surface, year built and price per m², plus their tenants (rent, administration fees and deposit, contract end, extensions and annexes with a rent history, contact details), insurance policies (with the premium) and repairs & replacements, each with its history.
 - **Savings plans** — IKE, IKZE, PPK, OFE and insurance policies (counted at their withdrawal value): contributions by you, your employer or the state, values from statements, and for IKE/IKZE the yearly limit with how much more you can pay in; for insurance, the yearly indexation date.
 - **Holdings** — profit and loss over time per stock (dividends included), FIFO or average cost, a price chart with indicators (RSI, MACD with divergences, moving averages, Parabolic SAR), key company facts and volatility.
+- **Market mood** — a 0–100 fear & greed reading of the US market (FinAssist's own, from seven public market series).
 - **Watchlists and Stock analysis** — follow any ticker with the columns you choose (price, IV percentile, next dividend and earnings, dividend yield, sector, day / month / year-to-date change), with the stocks you hold marked; open any ticker for its full details: company profile, volume, the expected move priced into its options, reported financials, insider trades and peers.
 - **Overview** — net worth, value over time, breakdown by asset class, currency, place and sector, today's movers.
 - **Performance** — time-weighted and money-weighted return, compared with the S&P 500 (total return, in PLN).
