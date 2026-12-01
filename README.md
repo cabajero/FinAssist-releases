@@ -9,16 +9,17 @@ This repository holds the **released app** only.
 ## What it does
 
 - **Interactive Brokers** — imports Activity Flex statements (file or automatic sync on your schedule): stocks, ETFs, options, dividends, withholding tax, corporate actions, cash.
-- **Crypto** — automatic read-only sync with Binance and Coinbase, transaction history (CSV) from Binance, Coinbase, Crypto.com (App and Exchange) and Revolut, or entries by hand; live prices from Coinbase, Binance and Crypto.com.
+- **Crypto** — automatic read-only sync with Binance and Coinbase, transaction history (CSV) from Binance, Coinbase, Crypto.com (App and Exchange) and Revolut, or entries by hand; live prices from Coinbase, Binance and Crypto.com, and daily price history from Binance.
 - **Options** — open contracts with live prices (with a tastytrade account), vertical spreads as one row with a profit-and-loss chart, a yearly summary of closed options.
-- **Cash and real estate** — bank and savings balances per place; properties with purchase details, co-ownership share and dated valuations, plus their tenants (rent, administration fees, contract length and extensions), insurance policies and repairs & replacements, each with its history.
+- **Cash and real estate** — bank and savings balances per place; properties with purchase details, co-ownership share and dated valuations, surface, year built and price per m², plus their tenants (rent, administration fees and deposit, contract end, extensions and annexes with a rent history, contact details), insurance policies (with the premium) and repairs & replacements, each with its history.
 - **Savings plans** — IKE, IKZE, PPK, OFE and insurance policies (counted at their withdrawal value): contributions by you, your employer or the state, values from statements, and for IKE/IKZE the yearly limit with how much more you can pay in; for insurance, the yearly indexation date.
-- **Holdings** — profit and loss over time per stock (dividends included), a price chart with indicators (RSI, MACD with divergences, moving averages, Parabolic SAR), key company facts and volatility.
+- **Holdings** — profit and loss over time per stock (dividends included), FIFO or average cost, a price chart with indicators (RSI, MACD with divergences, moving averages, Parabolic SAR), key company facts and volatility.
 - **Watchlists and Stock analysis** — follow any ticker with the columns you choose (price, IV percentile, next dividend and earnings, dividend yield, sector, day / month / year-to-date change), with the stocks you hold marked; open any ticker for its full details: company profile, volume, the expected move priced into its options, reported financials, insider trades and peers.
-- **Overview** — net worth, value over time, breakdown by asset class, currency and place, today's movers.
+- **Overview** — net worth, value over time, breakdown by asset class, currency, place and sector, today's movers.
 - **Performance** — time-weighted and money-weighted return, compared with the S&P 500 (total return, in PLN).
 - **Income** — dividends and interest by month and by stock, with an estimate of the next 12 months.
 - **Taxes (PIT-38)** — sections C (shares and options, FIFO, NBP rate of the day before), D (crypto) and G (foreign dividends), share losses from earlier years, CSV export for you or your accountant.
+- **Your company and KSeF** — with a KSeF token for your company (test environment or production): download the invoices issued to it and by it by month or year, a report with filters and Excel export, issue new invoices in KSeF (from scratch or based on earlier ones, with customer and item lists and company lookup by NIP), and a PDF of any invoice with the KSeF verification QR code, in Polish or Polish + English.
 - **Reminders** — before a tenant contract ends, a property policy runs out or an insurance plan is indexed (the number of days is yours): on the Overview, as a macOS notification and, if you switch it on, as events in a "FinAssist" calendar in Apple Calendar.
 - **Export** — holdings, transactions, realized sales and income as files for Excel.
 - **Backups and privacy** — automatic backups (optionally encrypted) to a folder of your choice, one-click restore; app lock with Touch ID; saved keys encrypted behind the macOS Keychain. Light and dark mode.
@@ -48,6 +49,7 @@ Everything stays on your Mac, in `~/Library/Application Support/com.finassist.ap
 - the IBKR Flex Web Service, Binance and Coinbase (only if you set up sync; exchange keys must be read-only),
 - tastytrade and Finnhub (only if you add a key: option prices, levels and expected moves, company facts, financials and insider trades),
 - the NBP API (exchange rates),
+- KSeF, the Ministry of Finance's e-invoicing system (api.ksef.mf.gov.pl, or api-test.ksef.mf.gov.pl for its test environment; only if you add a KSeF token for your company), and its VAT payer register (wl-api.mf.gov.pl; only when you look a company up by NIP — only the NIP is sent),
 - Yahoo Finance, Coinbase, Binance and Crypto.com (prices — requests contain only tickers),
 - GitHub (this repository: is there a new version, and the update itself).
 
@@ -55,4 +57,4 @@ On your Mac it can also show notifications (macOS asks first) and, only if you s
 
 ## Disclaimer
 
-FinAssist's tax figures are **estimates** to check against your own records before filing; they are not tax advice. Indicators, key facts and option charts are information, not investment advice. Rules for crypto and for deducting losses follow the PIT act as implemented in the app — confirm them with a tax advisor.
+FinAssist's tax figures are **estimates** to check against your own records before filing; they are not tax advice. Indicators, key facts and option charts are information, not investment advice. Invoices sent to KSeF production are real, legally binding invoices — try the test environment first. Rules for crypto and for deducting losses follow the PIT act as implemented in the app — confirm them with a tax advisor.
