@@ -14,8 +14,9 @@ This repository holds the **released app** only. Every release also has the **us
 - **Cash and real estate** — bank and savings balances per place; properties with purchase details, co-ownership share and dated valuations, surface, year built and price per m², plus their tenants (rent, administration fees and deposit, contract end, extensions and annexes with a rent history, contact details), insurance policies (with the premium) and repairs & replacements, each with its history.
 - **Savings plans** — IKE, IKZE, PPK, OFE and insurance policies (counted at their withdrawal value): contributions by you, your employer or the state, values from statements, and for IKE/IKZE the yearly limit with how much more you can pay in; for insurance, the yearly indexation date.
 - **Holdings** — profit and loss over time per stock (dividends included), FIFO or average cost, a price chart with indicators (RSI, MACD with divergences, moving averages, Parabolic SAR), key company facts and volatility.
+- **Valuation (DCF)** — a discounted cash flow model of any stock from its reported figures, every assumption editable and saved: fair value in bear / base / bull cases, what growth today's price assumes, a forecast table and a sensitivity grid.
 - **Market mood** — a 0–100 fear & greed reading of the US market (FinAssist's own, from seven public market series).
-- **Watchlists and Stock analysis** — follow any ticker with the columns you choose (price, IV percentile, next dividend and earnings, dividend yield, sector, day / month / year-to-date change), with the stocks you hold marked; open any ticker for its full details: company profile, volume, the expected move priced into its options, reported financials, insider trades and peers.
+- **Watchlists and Stock analysis** — follow any ticker with the columns you choose (price, IV percentile, next dividend and earnings, dividend yield, sector, day / month / year-to-date change), with the stocks you hold marked; open any ticker for its full details: what the company does and how it makes money (the latest quarter or year as a flow from revenue — split by product or segment for US companies, from their SEC filings — to net profit, with margins, key points and trends), an analyst forecast chart with the 12-month price targets, company profile, volume, the expected move priced into its options, reported financials, insider trades and peers.
 - **Overview** — net worth, value over time, breakdown by asset class, currency, place and sector, today's movers.
 - **Performance** — time-weighted and money-weighted return, compared with the S&P 500 (total return, in PLN).
 - **Income** — dividends and interest by month and by stock, with an estimate of the next 12 months.
@@ -52,10 +53,12 @@ Everything stays on your Mac, in `~/Library/Application Support/com.finassist.ap
 - the NBP API (exchange rates),
 - KSeF, the Ministry of Finance's e-invoicing system (api.ksef.mf.gov.pl, or api-test.ksef.mf.gov.pl for its test environment; only if you add a KSeF token for your company), and its VAT payer register (wl-api.mf.gov.pl; only when you look a company up by NIP — only the NIP is sent),
 - Yahoo Finance, Coinbase, Binance and Crypto.com (prices — requests contain only tickers),
+- Wikidata and Wikipedia (what a company does) and Nasdaq (analysts' price targets) — tickers and article titles only,
+- SEC EDGAR (www.sec.gov, data.sec.gov; revenue by segment of US companies) — only after you enter a contact email, which the SEC requires with every request; it is sent to the SEC only,
 - GitHub (this repository: is there a new version, and the update itself).
 
 On your Mac it can also show notifications (macOS asks first) and, only if you switch it on, add reminder events to Apple Calendar (macOS asks whether FinAssist may use Calendar). Those events — with the property and the tenant’s name or insurer — then sync wherever your calendar does, e.g. iCloud.
 
 ## Disclaimer
 
-FinAssist's tax figures are **estimates** to check against your own records before filing; they are not tax advice. Indicators, key facts and option charts are information, not investment advice. Invoices sent to KSeF production are real, legally binding invoices — try the test environment first. Rules for crypto and for deducting losses follow the PIT act as implemented in the app — confirm them with a tax advisor.
+FinAssist's tax figures are **estimates** to check against your own records before filing; they are not tax advice. Valuations, price targets, indicators, key facts and option charts are information, not investment advice. Invoices sent to KSeF production are real, legally binding invoices — try the test environment first. Rules for crypto and for deducting losses follow the PIT act as implemented in the app — confirm them with a tax advisor.
